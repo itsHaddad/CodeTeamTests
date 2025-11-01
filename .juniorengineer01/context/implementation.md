@@ -1,0 +1,1 @@
+- Added RNG-driven map generation with reachability enforcement plus exported helpers (`DEFAULT_MAP_OPTIONS`, `floodFillReachableTiles`, `createDefaultMapDescriptor`) in `src/env/maps.js:1`; gridworld’s descriptor resolution now prefers factory output and seeds map creation when provided (`src/env/gridworld.js:1`).
