@@ -155,3 +155,8 @@
 - FAILED – `npm run dev -- --host 127.0.0.1 --port 4173` (sandbox) timed out after 15 s; external browser smoke still outstanding.
 - PENDING – External browser smoke (seed 1234, 15×10 map) awaits out-of-sandbox execution; dev server launch is blocked inside current environment.
 - **BLOCKED** Manual browser smoke (seed 1234, 15×10 map) – requires external run covering play→pause→step, speed sweep, and reset with captured telemetry evidence.
+- PASSED npm run build
+- PASSED npm run replay -- --seed 1234 --steps 180
+- PASSED npm test
+- BLOCKED npm run dev -- --host 127.0.0.1 --port 4173 (sandbox denied permission; run externally)
+- **PENDING** External browser smoke via `npm run dev -- --host 127.0.0.1 --port 4173` (seed 1234, 15×10 map; validate play→pause→step, speed sweep, reset, and capture telemetry evidence).
