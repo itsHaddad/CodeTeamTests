@@ -1,0 +1,2 @@
+- name=gridworld-ui | definition_of_done=Out-of-sandbox browser run captures screenshots/logs after exercising play/pause/step, speed sweep, reset, and verifies rewards/hazards/telemetry. | owner=qa_engineer | status=blocked | summary=External browser smoke still outstanding; checklist recorded and awaiting manual evidence.
+- name=rng-core | definition_of_done=Unit tests green. | owner=software_engineer | status=complete | summary=RNG ready for QA.

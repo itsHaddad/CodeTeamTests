@@ -162,7 +162,7 @@ export function createCanvasRenderer(canvas, options = {}) {
       drawGrid(ctx, width, height, cellWidth, cellHeight);
     }
 
-    const agent = state.agent ?? state.player ?? { x: 0, y: 0 };
+    const agent = state.agent ?? state.player ?? state.agentPosition ?? { x: 0, y: 0 };
     const agentX = ((agent.x ?? 0) + 0.5) * cellWidth;
     const agentY = ((agent.y ?? 0) + 0.5) * cellHeight;
     const radius = Math.min(cellWidth, cellHeight) * 0.35;
