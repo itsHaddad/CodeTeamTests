@@ -306,3 +306,16 @@ STAGED, MODIFIED:...
   "status": "handoff"
 }
   Instructions: Added deterministic Node test coverage for RNG repeatability, gridworld wall/reward/hazard behaviour, and map reachability, and updated `npm test` to run them; the suite now passes, but manual browser smoke remains blocked until someone runs the dev server outside this sandbox.
+- Turn 36: **git_commit** [complete] Commit captured for the deterministic gridworld UI wiring, replay harness, and test coverage; manual browser QA remains blocked until run outside the sandbox.
+  Instructions: Generate a Conventional Commit message summarizing the verified changes. Stage modified files with `git add -A`, create the commit, and record the final commit summary in context_updates.decisions. If there is nothing to commit, state that explicitly without failing. If branch...
+- Turn 37: **conductor** [handoff] Handoff -> git_commit | Commit the staged gridworld updates (UI wiring, replay harness, automated tests). Note in the message that `npm run build`, `npm run replay -- --seed 1234 --steps 180`, and `npm test` all passed, and call out that manual UI smoke remains pending due to the sandboxed dev server block. Leave the outstanding release decision unchanged.
+  Handoff: git_commit
+  Instructions: Blocking criteria:
+- Final decision indicates work is still blocked.
+- Verification contains failures or pending work.
+
+Repository status:
+            STAGED: juniorengineer01/context/decisions.md
+MODIFIED: AGENTS.md
+
+Before selecting the next agent, inspect the repository sta...

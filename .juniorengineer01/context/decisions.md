@@ -247,3 +247,14 @@ Verification:
 - npm run replay -- --seed 1234 --steps 180
 - npm run dev -- --host 127.0.0.1 --port 4173 (fails in sandbox: Operation not permitted; run browser smoke externally)
 - QA remains blocked pending manual browser verification despite the new automated coverage.
+- feat: wire deterministic gridworld UI controls and tests
+
+- hook random agent, map generator, and game loop through main bootstrap
+- implement canvas renderer and control panel with telemetry and event API
+- add deterministic replay harness and Jest coverage for RNG, gridworld, and maps
+
+Verification:
+- npm run build
+- npm run replay -- --seed 1234 --steps 180
+- npm test
+- npm run dev -- --host 127.0.0.1 --port 4173 (fails: sandbox blocks dev server; run externally)
