@@ -745,3 +745,14 @@ Verification:
 - npm run replay -- --seed 1234 --steps 180
 - npm run dev -- --host 127.0.0.1 --port 4173 (blocked: sandbox operation not permitted; requires external browser smoke)
 - QA blocked pending external browser smoke evidence.
+- docs: capture gridworld ui qa blockers
+
+Record the external browser smoke checklist across AGENTS.md, milestones, verification, and the test plan so the gridworld UI milestone reflects the QA handoff.
+
+Follow-up: Collect external browser smoke evidence (seed 1234 on the 15x10 map) before clearing the release gate.
+
+Tests:
+- npm test
+- npm run build
+- npm run replay -- --seed 1234 --steps 180
+- npm run dev -- --host 127.0.0.1 --port 4173 (blocked: Operation not permitted)

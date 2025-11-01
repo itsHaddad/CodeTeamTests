@@ -440,3 +440,19 @@ Before selecting the next agent, inspect the repository status and AGENT...
   Instructions: Sandbox blocks `npm run dev`; draft the external browser smoke checklist (seed 1234 on 15×10 map, play→pause→step, speed sweep, reset, telemetry review), note expected PASS signals, and capture how to report evidence so we can log it in verification and unblock release.
 - Turn 7: **conductor** [handoff] {"next_agent":"qa_engineer","instructions":"Wait for a human to run the browser smoke outside the sandbox; once you receive screenshots or logs confirming the checklist, record the PASS result in verification and flip the milestone to complete.","context_updates":{"test_plan":["Manual browser smoke (seed 1234, 15×10 map): run `npm run dev -- --host 127.0.0.1 --port 4173` externally, confirm play→pause→step advances one action, sweep the speed slider, trigger reset, verify canvas rendering, and capture telemetry (step, reward, last action, tick rate) with screenshots or video evidence."],"verification":["PENDING – External browser smoke (seed 1234, 15×10 map) awaits out-of-sandbox execution; dev server launch is blocked inside current environment."],"milestones":{"gridworld-ui":{"status":"qa_in_progress","notes":"Awaiting external browser smoke evidence (seed 1234 on 15×10 map)."}},"current_milestone":"gridworld-ui","notes":["Thought: Manual UI verification still blocked; log the external smoke checklist and keep the milestone in QA until evidence arrives.","Action: none","Observation: qa_engineer to monitor for the external run and attach PASS evidence once it’s captured."]},"status":"handoff"}
   Instructions: Sandbox still blocks the dev server. I’ve prepared the external browser smoke checklist (seed 1234 on the 15×10 map) with the exact PASS signals and evidence capture instructions so we can log the outcome once someone runs it outside.
+- Turn 8: **git_commit** [complete] Commit ready: QA context docs and AGENTS log now capture the external gridworld UI smoke checklist while the release stays blocked pending real browser evidence.
+  Instructions: Generate a Conventional Commit message summarizing the verified changes. Stage modified files with `git add -A`, create the commit, and record the final commit summary in context_updates.decisions. If there is nothing to commit, state that explicitly without failing. If branch...
+- Turn 9: **conductor** [handoff] Handoff -> qa_engineer | Sandbox still blocks `npm run dev`; run the browser smoke externally. Start `npm run dev -- --host 127.0.0.1 --port 4173`, load the 15×10 grid with seed 1234, then exercise play→pause→step, sweep the speed slider, reset, and verify canvas rendering, wall collisions, reward/hazard consumption, and telemetry updates. Capture evidence (screenshots or short recording plus noted telemetry values) and report PASS/FAIL details in verification. If everything passes, clear the release gate by recording the PASS entry, updating the final decision, and flipping gridworld-ui to complete; otherwise document the issues.
+  Handoff: qa_engineer
+  Instructions: Blocking criteria:
+- Final decision indicates work is still blocked.
+- Verification contains failures or pending work.
+- Milestones still open: gridworld-ui (qa_in_progress)
+
+Repository status:
+            STAGED: juniorengineer01/context/decisions.md
+MODIFIED: AGENTS.md
+
+Befo...
+- Turn 10: **qa_engineer** [ok] Dev server still can’t remain up inside the sandbox (times out after 15 s), so I couldn’t exercise the browser smoke; external evidence is still required before QA can sign off.
+  Instructions: Sandbox still blocks `npm run dev`; run the browser smoke externally. Start `npm run dev -- --host 127.0.0.1 --port 4173`, load the 15×10 grid with seed 1234, then exercise play→pause→step, sweep the speed slider, reset, and verify canvas rendering, wall collisions, reward/haz...
