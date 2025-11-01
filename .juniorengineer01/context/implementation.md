@@ -1,2 +1,1 @@
-- - realtest/itsHaddad-CodeTeamTests/src/engine/gameLoop.js:1 rewrote the loop around a requestAnimationFrame scheduler with speed budgeting, event hub hooks, and snapshot broadcasting so gridworld+agent execute observe→decide→act deterministically.
-- - realtest/itsHaddad-CodeTeamTests/src/engine/gameLoop.js:109 reset now re-seeds the grid, primes agent observations, and emits a reset snapshot for downstream renderer/telemetry consumers.
+- package.json:8 now exposes `npm run replay`, and scripts/replay.js:1 adds a headless harness that instantiates the shared RNG, map factory, gridworld, and game loop twice per seed to assert deterministic snapshots while suppressing timestamp noise.

@@ -83,3 +83,20 @@
 - Run npm run build to ensure the bundle succeeds with the new loop.
 - Schedule npm test (when harness lands) to cover play/pause/step invariants and snapshot structure.
 - Manual: launch the UI, use fixed seed to compare play vs step runs, and confirm telemetry reflects speed and done states.
+- Rerun `npm run build` after agent or loop changes to confirm the bundle stays healthy until the Jest harness lands.
+- Run `npm run build` to ensure the bundle continues to compile.
+- Add the planned Jest coverage for RNG/environment when ready and execute `npm test`.
+- Manual smoke: load npm dev server, verify deterministic reset (seed 1234), play/pause/step, speed slider effect, reward/hazard visualization, and telemetry accuracy.
+- Run the browser manually via `npm run dev` to confirm canvas rendering, 60 FPS play mode, play/pause/step/reset controls, speed slider behaviour, and telemetry updates.
+- Execute the planned Jest suites for RNG/gridworld determinism once they’re implemented to lock in regression coverage.
+- Add or restore the deterministic replay harness script, then rerun it with seed 1234 for ≥150 steps to capture PASS evidence.
+- Run `npm run replay -- --seed <seed> --steps <n>` for additional seeds or durations to capture deterministic evidence alongside browser QA.
+- Manual browser smoke via `npm run dev`: verify canvas rendering, play/pause/step cycle, speed slider effects, telemetry updates, and reward/hazard visuals.
+- Implement and execute Jest coverage for RNG determinism, gridworld step effects, and map reachability (`npm test`).
+- Run browser smoke via `npm run dev` to exercise canvas rendering, play/pause/step, speed slider, reward/hazard updates, and telemetry.
+- Implement and execute planned Jest coverage for RNG determinism, gridworld step effects, and map reachability (`npm test`).
+- Re-run the manual browser checklist (seed=1234, 15×10, play/pause/step, speed slider, reset, reward/hazard visuals, telemetry) once the dev server can run in an interactive environment.
+- Keep the recorded build (`npm run build`) and deterministic replay (`npm run replay -- --seed 1234 --steps 180`) as pre-check evidence; add Jest coverage for RNG/gridworld when ready.
+- Manual browser smoke remains pending externally: run `npm run dev -- --host 0.0.0.0 --port 4173`, open http://localhost:4173/, seed 1234 on a 15×10 grid, exercise play→pause→step, sweep the speed slider, confirm reward/hazard consumption plus telemetry updates, then reset and capture PASS/FAIL evidence before shutting the server down. Follow-on automation: add Jest coverage for RNG determinism, gridworld wall/reward logic, and controls, then execute `npm test`.
+- Automated Node coverage now runs via `npm test`, asserting RNG repeatability, gridworld tile-effect consistency, and procedural map reachability.
+- Manual browser smoke checklist (seed 1234, 15×10 grid, play/pause/step, speed slider, reset, reward/hazard visuals, telemetry) still needs to be executed off-sandbox once `npm run dev` can start.

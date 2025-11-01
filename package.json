@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "node scripts/devServer.js",
     "build": "node scripts/build.js",
-    "test": "node --test"
+    "test": "node --test tests",
+    "replay": "node scripts/replay.js"
   },
   "repository": {
     "type": "git",
