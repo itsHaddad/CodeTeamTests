@@ -160,3 +160,4 @@
 - PASSED npm test
 - BLOCKED npm run dev -- --host 127.0.0.1 --port 4173 (sandbox denied permission; run externally)
 - **PENDING** External browser smoke via `npm run dev -- --host 127.0.0.1 --port 4173` (seed 1234, 15×10 map; validate play→pause→step, speed sweep, reset, and capture telemetry evidence).
+- **BLOCKED** External browser smoke (`npm run dev -- --host 127.0.0.1 --port 4173`, seed 1234, 15x10 map, play→pause→step, speed sweep, reset) – sandbox denies hosting; awaiting screenshots or a short recording plus telemetry notes for step, reward, last action, and tick rate from an external run.

@@ -1004,3 +1004,14 @@ Verification:
 - npm test
 - npm run dev -- --host 127.0.0.1 --port 4173 (blocked: sandbox denied permission)
 - QA blocked pending external browser smoke evidence.
+- docs: record gridworld ui qa blockers
+
+- sync decisions, milestones, test plan, and verification ledgers with the external smoke checklist and sandbox limitations for the gridworld UI
+- capture AGENTS handoff guidance so reviewers understand the pending browser evidence before release
+
+Verification:
+- npm run build
+- npm run replay -- --seed 1234 --steps 180
+- npm test
+- npm run dev -- --host 127.0.0.1 --port 4173 (blocked: sandbox denied permission)
+- QA blocked pending external browser smoke evidence.
