@@ -72,4 +72,42 @@
 - **PASSED** `npm run replay -- --seed 1234 --steps 180` – deterministic twin runs match for seed 1234 (180 steps).
 - **PASSED** `npm test` – Node-based coverage confirms RNG repeatability, gridworld wall/reward/hazard behaviour, and ≥50% reachable map space.
 - **BLOCKED** `npm run dev -- --host 127.0.0.1 --port 4173` – sandbox denied permission; browser smoke requires external execution.
+- PASSED npm run build
+- PASSED npm run build
+- NOT RUN - pending Jest harness for RNG and gridworld; tools budget exhausted this pass.
+- PASSED npm run build
+- PASSED npm run build
+- NOT RUN - pending Jest harness for RNG and gridworld; tools budget exhausted this pass.
+- node --input-type=module …create({ width: 12, height: 8 }) → ratio 1.00 free 49 reachable 49
+- node --input-type=module …create({ width: 10, height: 10, wallDensity: 0.55 }) → ratio 0.84
+- PASSED npm run build
+- PASSED npm run build
+- NOT RUN - pending Jest harness for RNG and gridworld; tools budget exhausted this pass.
+- PASSED npm run build
+- PASSED npm run build
+- NOT RUN - pending Jest harness for RNG and gridworld; tools budget exhausted this pass.
+- node --input-type=module …create({ width: 12, height: 8 }) → ratio 1.00 free 49 reachable 49
+- node --input-type=module …create({ width: 10, height: 10, wallDensity: 0.55 }) → ratio 0.84
+- NOT RUN npm run build (tool budget exhausted after loop rewrite)
+- PASSED npm run build
+- PASSED npm run build
+- **PASSED** Node harness deterministic replay (seed 1234, 150 steps) – transitions matched across resets/fresh harness, legal actions enforced, reward/hazard tiles consumed once, and speed controls clamped to ≥0.1×.
+- **PASSED** `npm run build` – bundle generated in `dist/` without errors.
+- **PASSED** npm run build – regenerated the bundle and removed the temporary dist/ artifact after capturing logs.
+- **FAILED** deterministic replay harness (seed 1234, 180 steps) – repository has no script matching *replay*.js/.mjs, so the required run could not execute.
+- PASSED npm run replay -- --seed 1234 --steps 180
+- **PASSED** `npm run build` – bundler completed via `scripts/build.js`; output staged in `dist/` for this validation run.
+- **PASSED** `npm run replay -- --seed 1234 --steps 180` – harness confirmed identical transition snapshots across twin runs (seed 1234, 180 steps).
+- **PASSED** `npm run build` (scripts/build.js) – bundle generated successfully; removed `dist/` afterward to keep the worktree clean.
+- **PASSED** `npm run replay -- --seed 1234 --steps 180` – harness reported deterministic PASS (seed 1234, 181 ticks) with matching snapshots across twin runs.
+- **FAILED** npm run dev (timeout 10)** – sandbox returned “Operation not permitted,” dev server never started so UI walkthrough couldn’t proceed.
+- **PASSED** `npm run build` – bundle regenerated successfully; cleaned the transient `dist/` artefact afterward.
+- **PASSED** `npm run replay -- --seed 1234 --steps 180` – deterministic snapshots still match across twin runs, so seeded reproducibility holds.
+- **BLOCKED** `timeout 10 npm run dev -- --host 127.0.0.1 --port 4173` – sandbox returned “Operation not permitted”; manual UI smoke must be completed off-sandbox.
+- **PASSED** `npm test` – executed Node tests in `tests/` covering RNG determinism, gridworld wall/reward/hazard effects, and map reachability constraints.
+- **PASSED** `npm run build` – bundle compiles cleanly; `dist/` removed after log capture.
+- **PASSED** `npm run replay -- --seed 1234 --steps 180` – deterministic twin runs match for seed 1234 (180 steps).
+- **PASSED** `npm test` – Node-based coverage confirms RNG repeatability, gridworld wall/reward/hazard behaviour, and ≥50% reachable map space.
+- **BLOCKED** `npm run dev -- --host 127.0.0.1 --port 4173` – sandbox denied permission; browser smoke requires external execution.
 - **BLOCKED** Manual browser smoke (external) – Run `npm run dev -- --host 127.0.0.1 --port 4173` outside the sandbox, open http://127.0.0.1:4173, load the 15x10 grid with seed 1234, exercise play->pause->step, sweep the speed slider, and reset while confirming canvas rendering, wall collisions, reward/hazard consumption, and telemetry snapshots. Sandbox blocks the dev server with "Operation not permitted"; awaiting out-of-sandbox evidence.
+- **BLOCKED** Manual browser smoke via `npm run dev -- --host 127.0.0.1 --port 4173` with seed 1234 on the 15×10 map; sandbox returns “Operation not permitted.” Need external evidence covering play→pause→step, speed sweep, reset, canvas rendering, and telemetry updates.
