@@ -62,3 +62,106 @@ Follow-ups:
 - Author the planned Jest unit and integration tests, execute `npm test`, and document results plus the manual replay checklist in AGENTS.md.
 - Replace or harden the bespoke dev server once registry access is available, and record verification evidence prior to requesting release.
 - Gridworld core ready for follow-on engine work; hand off to the engine specialist for game-loop integration and test scaffolding.
+- feat: bootstrap gridworld agent playground
+
+* add deterministic rng, gridworld core, and map factory with reachability checks
+* scaffold UI, agent, and engine modules with dev/build/test scripts
+* record planning/verification notes in README, AGENTS, and context docs
+
+Verification:
+- npm run build
+- Tests pending: Jest harness for RNG and gridworld
+- Release blocked: do not deploy from branch `issue-2` until the gridworld gameplay, Jest suite, and manual verification checklist are complete and recorded.
+- ## Summary
+- Introduce a deterministic linear-congruential RNG with seeding and helpers so every system can reproduce runs.
+- Rebuild the Gridworld environment to handle legal-move validation, tile effects, reward/hazard consumption, and episode termination against map descriptors.
+- Add RNG-driven map factories with reachability checks, plus doc updates capturing requirements, plan, and verification context for downstream contributors.
+
+## Testing
+- `npm run build`
+
+## Follow-ups
+- Wire up the remaining game loop, UI controls/canvas renderer, and scripted agent behaviour to deliver the playable MVP.
+- Implement the planned Jest coverage (RNG determinism, gridworld step effects, map reachability) and capture `npm test` output alongside the manual replay checklist in AGENTS.md.
+- Revisit the dev server/tooling story once registry access allows Vite/Vitest or equivalent installation, and document the resulting workflow.
+- docs: capture gridworld planning context
+- log the conductor -> feature planner session in AGENTS.md
+- persist junior engineer context files for requirements, plan, and notes
+- Tests: not run (docs only)
+- Scaffolding complete; ready for detailed Gridworld mechanics, renderer, and agent behaviour implementation.
+- Release blocked: hold the Gridworld MVP on branch `issue-2` until the engine/env logic, UI wiring, and test suite are completed and recorded.
+- Summary:
+- Scaffolded the Gridworld project with custom Node scripts for dev/build/test and established the HTML/CSS/UI shell plus stub engine, environment, agent, and UI modules to unblock future feature work.
+- Captured planning context files and AGENTS updates so downstream contributors share requirements, implementation outline, and test strategy before coding.
+- Testing:
+- `npm run build`
+- Follow-ups:
+- Implement deterministic RNG, gridworld mechanics, agent loop, renderer, controls, and telemetry to satisfy MVP requirements.
+- Author the planned Jest unit and integration tests, execute `npm test`, and document results plus the manual replay checklist in AGENTS.md.
+- Replace or harden the bespoke dev server once registry access is available, and record verification evidence prior to requesting release.
+- docs: capture gridworld planning context
+- log the conductor -> feature planner session in AGENTS.md
+- persist junior engineer context files for requirements, plan, and notes
+- Tests: not run (docs only)
+- Scaffolding complete; ready for detailed Gridworld mechanics, renderer, and agent behaviour implementation.
+- Release blocked: hold the Gridworld MVP on branch `issue-2` until the engine/env logic, UI wiring, and test suite are completed and recorded.
+- Summary:
+- Scaffolded the Gridworld project with custom Node scripts for dev/build/test and established the HTML/CSS/UI shell plus stub engine, environment, agent, and UI modules to unblock future feature work.
+- Captured planning context files and AGENTS updates so downstream contributors share requirements, implementation outline, and test strategy before coding.
+- Testing:
+- `npm run build`
+- Follow-ups:
+- Implement deterministic RNG, gridworld mechanics, agent loop, renderer, controls, and telemetry to satisfy MVP requirements.
+- Author the planned Jest unit and integration tests, execute `npm test`, and document results plus the manual replay checklist in AGENTS.md.
+- Replace or harden the bespoke dev server once registry access is available, and record verification evidence prior to requesting release.
+- Gridworld core ready for follow-on engine work; hand off to the engine specialist for game-loop integration and test scaffolding.
+- docs: capture gridworld planning context
+- log the conductor -> feature planner session in AGENTS.md
+- persist junior engineer context files for requirements, plan, and notes
+- Tests: not run (docs only)
+- Scaffolding complete; ready for detailed Gridworld mechanics, renderer, and agent behaviour implementation.
+- Release blocked: hold the Gridworld MVP on branch `issue-2` until the engine/env logic, UI wiring, and test suite are completed and recorded.
+- Summary:
+- Scaffolded the Gridworld project with custom Node scripts for dev/build/test and established the HTML/CSS/UI shell plus stub engine, environment, agent, and UI modules to unblock future feature work.
+- Captured planning context files and AGENTS updates so downstream contributors share requirements, implementation outline, and test strategy before coding.
+- Testing:
+- `npm run build`
+- Follow-ups:
+- Implement deterministic RNG, gridworld mechanics, agent loop, renderer, controls, and telemetry to satisfy MVP requirements.
+- Author the planned Jest unit and integration tests, execute `npm test`, and document results plus the manual replay checklist in AGENTS.md.
+- Replace or harden the bespoke dev server once registry access is available, and record verification evidence prior to requesting release.
+- docs: capture gridworld planning context
+- log the conductor -> feature planner session in AGENTS.md
+- persist junior engineer context files for requirements, plan, and notes
+- Tests: not run (docs only)
+- Scaffolding complete; ready for detailed Gridworld mechanics, renderer, and agent behaviour implementation.
+- Release blocked: hold the Gridworld MVP on branch `issue-2` until the engine/env logic, UI wiring, and test suite are completed and recorded.
+- Summary:
+- Scaffolded the Gridworld project with custom Node scripts for dev/build/test and established the HTML/CSS/UI shell plus stub engine, environment, agent, and UI modules to unblock future feature work.
+- Captured planning context files and AGENTS updates so downstream contributors share requirements, implementation outline, and test strategy before coding.
+- Testing:
+- `npm run build`
+- Follow-ups:
+- Implement deterministic RNG, gridworld mechanics, agent loop, renderer, controls, and telemetry to satisfy MVP requirements.
+- Author the planned Jest unit and integration tests, execute `npm test`, and document results plus the manual replay checklist in AGENTS.md.
+- Replace or harden the bespoke dev server once registry access is available, and record verification evidence prior to requesting release.
+- Gridworld core ready for follow-on engine work; hand off to the engine specialist for game-loop integration and test scaffolding.
+- feat: bootstrap gridworld agent playground
+- * add deterministic rng, gridworld core, and map factory with reachability checks
+- * scaffold UI, agent, and engine modules with dev/build/test scripts
+- * record planning/verification notes in README, AGENTS, and context docs
+- Verification:
+- npm run build
+- Tests pending: Jest harness for RNG and gridworld
+- Release blocked: do not deploy from branch `issue-2` until the gridworld gameplay, Jest suite, and manual verification checklist are complete and recorded.
+- ## Summary
+- Introduce a deterministic linear-congruential RNG with seeding and helpers so every system can reproduce runs.
+- Rebuild the Gridworld environment to handle legal-move validation, tile effects, reward/hazard consumption, and episode termination against map descriptors.
+- Add RNG-driven map factories with reachability checks, plus doc updates capturing requirements, plan, and verification context for downstream contributors.
+- ## Testing
+- `npm run build`
+- ## Follow-ups
+- Wire up the remaining game loop, UI controls/canvas renderer, and scripted agent behaviour to deliver the playable MVP.
+- Implement the planned Jest coverage (RNG determinism, gridworld step effects, map reachability) and capture `npm test` output alongside the manual replay checklist in AGENTS.md.
+- Revisit the dev server/tooling story once registry access allows Vite/Vitest or equivalent installation, and document the resulting workflow.
+- Backend loop ready for QA once automated or manual verification runs; leaving branch unverified for now.

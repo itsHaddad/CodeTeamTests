@@ -89,3 +89,28 @@ MODIFIED: .juniorengineer01/context/test_plan.md
 MODIFIED: .junior...
 - Turn 2: **env** [ok] Deterministic map factory now lives in `src/env/maps.js:1` with flood-fill validation, and gridworld falls back to the shared default descriptor when no factory is provided (`src/env/gridworld.js:1`).
   Instructions: Finish `src/env/maps.js`: implement deterministic map generation using the shared RNG, ensure ≥50% of free tiles are reachable (flood-fill validation), and provide a default map descriptor consumed by gridworld. Update `gridworld` if needed to accept the new map struct and pre...
+- Turn 3: **git_commit** [complete] Conventional Commit prepared and recorded for the gridworld scaffold workstream.
+  Instructions: Generate a Conventional Commit message summarizing the verified changes. Stage modified files with `git add -A`, create the commit, and record the final commit summary in context_updates.decisions. If there is nothing to commit, state that explicitly without failing. If branch...
+- Turn 4: **change_control** [complete] Release blocked: hold branch `issue-2` until gameplay features, automated tests, and manual QA evidence are delivered.
+  Instructions: Review the shared context, capture the release decision in context_updates.decisions, list remaining risks or rollback steps in context_updates.risks, and confirm any monitoring/post-release actions in context_updates.test_plan.
+- Turn 5: **pull_request** [complete] Drafted the reviewer-ready PR narrative. Drop the Summary/Testing/Follow-ups block straight into the description and use the notes for review focus and rollout reminders.
+  Instructions: Draft the pull request summary using the shared context. Record the PR description or checklist in context_updates.decisions and add reviewer guidance to context_updates.notes, including the reminder to push the branch and open the PR.
+
+## Session 2025-11-01T18:29:19.120196Z
+- Turn 1: **conductor** [handoff] Handoff -> engine | Build out src/engine/gameLoop.js so we have reset/step/play/pause and speed control driven by requestAnimationFrame. Wire it to the gridworld + agent so each tick runs observe→decide→act, emits state snapshots for the renderer/telemetry, and respects deterministic seeding. Leave staged context docs untouched and capture any blockers.
+  Handoff: engine
+  Instructions: Blocking criteria:
+- Final decision indicates work is still blocked.
+- Verification contains failures or pending work.
+
+Repository status:
+            STAGED: juniorengineer01/context/decisions.md
+MODIFIED: .juniorengineer01/context/test_plan.md
+MODIFIED: AGENTS.md
+
+Before sel...
+- Turn 2: **backend_engineer** [in_progress] Replaced the stub game loop with a requestAnimationFrame-driven scheduler that budgets steps per frame, primes the agent on reset, and broadcasts rich snapshots to renderer/telemetry subscribers.
+  Handoff: qa_engineer
+  Instructions: Build out src/engine/gameLoop.js so we have reset/step/play/pause and speed control driven by requestAnimationFrame. Wire it to the gridworld + agent so each tick runs observe→decide→act, emits state snapshots for the renderer/telemetry, and respects deterministic seeding. Lea...
+- Turn 3: **qa_engineer** [ok] Re-connecting... 1/5
+  Instructions: Replaced the stub game loop with a requestAnimationFrame-driven scheduler that budgets steps per frame, primes the agent on reset, and broadcasts rich snapshots to renderer/telemetry subscribers.

@@ -1,1 +1,2 @@
-- Added RNG-driven map generation with reachability enforcement plus exported helpers (`DEFAULT_MAP_OPTIONS`, `floodFillReachableTiles`, `createDefaultMapDescriptor`) in `src/env/maps.js:1`; gridworld’s descriptor resolution now prefers factory output and seeds map creation when provided (`src/env/gridworld.js:1`).
+- - realtest/itsHaddad-CodeTeamTests/src/engine/gameLoop.js:1 rewrote the loop around a requestAnimationFrame scheduler with speed budgeting, event hub hooks, and snapshot broadcasting so gridworld+agent execute observe→decide→act deterministically.
+- - realtest/itsHaddad-CodeTeamTests/src/engine/gameLoop.js:109 reset now re-seeds the grid, primes agent observations, and emits a reset snapshot for downstream renderer/telemetry consumers.

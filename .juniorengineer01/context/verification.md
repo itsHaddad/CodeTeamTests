@@ -6,3 +6,12 @@
 - NOT RUN - pending Jest harness for RNG and gridworld; tools budget exhausted this pass.
 - node --input-type=module …create({ width: 12, height: 8 }) → ratio 1.00 free 49 reachable 49
 - node --input-type=module …create({ width: 10, height: 10, wallDensity: 0.55 }) → ratio 0.84
+- PASSED npm run build
+- PASSED npm run build
+- NOT RUN - pending Jest harness for RNG and gridworld; tools budget exhausted this pass.
+- PASSED npm run build
+- PASSED npm run build
+- NOT RUN - pending Jest harness for RNG and gridworld; tools budget exhausted this pass.
+- node --input-type=module …create({ width: 12, height: 8 }) → ratio 1.00 free 49 reachable 49
+- node --input-type=module …create({ width: 10, height: 10, wallDensity: 0.55 }) → ratio 0.84
+- NOT RUN npm run build (tool budget exhausted after loop rewrite)
