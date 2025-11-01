@@ -313,9 +313,116 @@
 - Execute `npm run dev -- --host 0.0.0.0 --port 4173` in an unrestricted environment and run the full manual checklist (seed 1234, 15×10 grid, play→pause→step, speed slider min/max, reset, reward/hazard consumption, telemetry accuracy); record PASS/FAIL plus artefacts in AGENTS.md.
 - After manual confirmation, rerun `npm run replay -- --seed 1234 --steps 180` and `npm test` to reconfirm determinism and unit coverage, then proceed with deployment monitoring focused on control responsiveness and reward/hazard state transitions.
 - External browser smoke (run `npm run dev -- --host 0.0.0.0 --port 4173` off-sandbox, open http://localhost:4173/, seed 1234 on a 15×10 grid, exercise play→pause→step, sweep speed slider, confirm reward/hazard visuals and telemetry, then reset); capture PASS/FAIL notes and artefacts, append to AGENTS.md and verification log after completion.
+- Unit: RNG repeatability with fixed seed; gridworld `step` rejects wall moves and updates reward/hazard tiles only once; map generator ensures ≥50% reachable free space.
+- Integration: Seeded episode replay over N steps produces identical transition log and cumulative reward across runs.
+- Manual: Seed=1234, size=15x10 play 200 steps twice verifying identical telemetry; confirm play/pause toggles, single-step advances exactly one action, speed slider changes tick interval, reset reinitializes RNG/map, rewards disappear post-collection.
+- Manual visual: Verify canvas draws agent, walls, rewards, hazards distinctly and maintains 60 FPS during continuous play on target hardware.
+- Manual: run npm run dev and confirm the scaffolded interface (canvas, controls, telemetry placeholders) renders correctly.
+- Manual: interact with the control form once logic is implemented to ensure createControls emits the expected events.
+- Implement the planned unit tests (RNG determinism, wall collisions, reward/hazard consumption, map reachability) and run `npm test` with recorded results.
+- Add an integration harness to confirm seeded runs reproduce identical transition logs for N steps and capture the telemetry snapshot.
+- Execute the manual checklist (seed replay, play/pause/step behavior, speed slider, reset, reward removal, telemetry accuracy) and log outcomes in AGENTS.md before re-requesting release.
+- Unit: RNG repeatability with fixed seed; gridworld `step` rejects wall moves and updates reward/hazard tiles only once; map generator ensures ≥50% reachable free space.
+- Integration: Seeded episode replay over N steps produces identical transition log and cumulative reward across runs.
+- Manual: Seed=1234, size=15x10 play 200 steps twice verifying identical telemetry; confirm play/pause toggles, single-step advances exactly one action, speed slider changes tick interval, reset reinitializes RNG/map, rewards disappear post-collection.
+- Manual visual: Verify canvas draws agent, walls, rewards, hazards distinctly and maintains 60 FPS during continuous play on target hardware.
+- Manual: run npm run dev and confirm the scaffolded interface (canvas, controls, telemetry placeholders) renders correctly.
+- Manual: interact with the control form once logic is implemented to ensure createControls emits the expected events.
+- Implement the planned unit tests (RNG determinism, wall collisions, reward/hazard consumption, map reachability) and run `npm test` with recorded results.
+- Add an integration harness to confirm seeded runs reproduce identical transition logs for N steps and capture the telemetry snapshot.
+- Execute the manual checklist (seed replay, play/pause/step behavior, speed slider, reset, reward removal, telemetry accuracy) and log outcomes in AGENTS.md before re-requesting release.
+- Add Jest coverage for RNG repeatability and `gridworld.step` effects once the testing harness is wired.
+- Unit: RNG repeatability with fixed seed; gridworld `step` rejects wall moves and updates reward/hazard tiles only once; map generator ensures ≥50% reachable free space.
+- Integration: Seeded episode replay over N steps produces identical transition log and cumulative reward across runs.
+- Manual: Seed=1234, size=15x10 play 200 steps twice verifying identical telemetry; confirm play/pause toggles, single-step advances exactly one action, speed slider changes tick interval, reset reinitializes RNG/map, rewards disappear post-collection.
+- Manual visual: Verify canvas draws agent, walls, rewards, hazards distinctly and maintains 60 FPS during continuous play on target hardware.
+- Manual: run npm run dev and confirm the scaffolded interface (canvas, controls, telemetry placeholders) renders correctly.
+- Manual: interact with the control form once logic is implemented to ensure createControls emits the expected events.
+- Implement the planned unit tests (RNG determinism, wall collisions, reward/hazard consumption, map reachability) and run `npm test` with recorded results.
+- Add an integration harness to confirm seeded runs reproduce identical transition logs for N steps and capture the telemetry snapshot.
+- Execute the manual checklist (seed replay, play/pause/step behavior, speed slider, reset, reward removal, telemetry accuracy) and log outcomes in AGENTS.md before re-requesting release.
+- Unit: RNG repeatability with fixed seed; gridworld `step` rejects wall moves and updates reward/hazard tiles only once; map generator ensures ≥50% reachable free space.
+- Integration: Seeded episode replay over N steps produces identical transition log and cumulative reward across runs.
+- Manual: Seed=1234, size=15x10 play 200 steps twice verifying identical telemetry; confirm play/pause toggles, single-step advances exactly one action, speed slider changes tick interval, reset reinitializes RNG/map, rewards disappear post-collection.
+- Manual visual: Verify canvas draws agent, walls, rewards, hazards distinctly and maintains 60 FPS during continuous play on target hardware.
+- Manual: run npm run dev and confirm the scaffolded interface (canvas, controls, telemetry placeholders) renders correctly.
+- Manual: interact with the control form once logic is implemented to ensure createControls emits the expected events.
+- Implement the planned unit tests (RNG determinism, wall collisions, reward/hazard consumption, map reachability) and run `npm test` with recorded results.
+- Add an integration harness to confirm seeded runs reproduce identical transition logs for N steps and capture the telemetry snapshot.
+- Execute the manual checklist (seed replay, play/pause/step behavior, speed slider, reset, reward removal, telemetry accuracy) and log outcomes in AGENTS.md before re-requesting release.
+- Add Jest coverage for RNG repeatability and `gridworld.step` effects once the testing harness is wired.
+- Implement and execute the planned Jest coverage for RNG determinism, gridworld step effects, and map reachability, recording `npm test` output.
+- Run the deterministic replay manual checklist (seed=1234, 200 steps, play/pause/step, speed slider, reset) and log outcomes in AGENTS.md before re-requesting release.
+- Once UI wiring lands, verify the canvas renderer, controls, and telemetry via `npm run dev`, capturing evidence for monitoring and post-release validation.
+- Unit: RNG repeatability with fixed seed; gridworld `step` rejects wall moves and updates reward/hazard tiles only once; map generator ensures ≥50% reachable free space.
+- Integration: Seeded episode replay over N steps produces identical transition log and cumulative reward across runs.
+- Manual: Seed=1234, size=15x10 play 200 steps twice verifying identical telemetry; confirm play/pause toggles, single-step advances exactly one action, speed slider changes tick interval, reset reinitializes RNG/map, rewards disappear post-collection.
+- Manual visual: Verify canvas draws agent, walls, rewards, hazards distinctly and maintains 60 FPS during continuous play on target hardware.
+- Manual: run npm run dev and confirm the scaffolded interface (canvas, controls, telemetry placeholders) renders correctly.
+- Manual: interact with the control form once logic is implemented to ensure createControls emits the expected events.
+- Implement the planned unit tests (RNG determinism, wall collisions, reward/hazard consumption, map reachability) and run `npm test` with recorded results.
+- Add an integration harness to confirm seeded runs reproduce identical transition logs for N steps and capture the telemetry snapshot.
+- Execute the manual checklist (seed replay, play/pause/step behavior, speed slider, reset, reward removal, telemetry accuracy) and log outcomes in AGENTS.md before re-requesting release.
+- Unit: RNG repeatability with fixed seed; gridworld `step` rejects wall moves and updates reward/hazard tiles only once; map generator ensures ≥50% reachable free space.
+- Integration: Seeded episode replay over N steps produces identical transition log and cumulative reward across runs.
+- Manual: Seed=1234, size=15x10 play 200 steps twice verifying identical telemetry; confirm play/pause toggles, single-step advances exactly one action, speed slider changes tick interval, reset reinitializes RNG/map, rewards disappear post-collection.
+- Manual visual: Verify canvas draws agent, walls, rewards, hazards distinctly and maintains 60 FPS during continuous play on target hardware.
+- Manual: run npm run dev and confirm the scaffolded interface (canvas, controls, telemetry placeholders) renders correctly.
+- Manual: interact with the control form once logic is implemented to ensure createControls emits the expected events.
+- Implement the planned unit tests (RNG determinism, wall collisions, reward/hazard consumption, map reachability) and run `npm test` with recorded results.
+- Add an integration harness to confirm seeded runs reproduce identical transition logs for N steps and capture the telemetry snapshot.
+- Execute the manual checklist (seed replay, play/pause/step behavior, speed slider, reset, reward removal, telemetry accuracy) and log outcomes in AGENTS.md before re-requesting release.
+- Add Jest coverage for RNG repeatability and `gridworld.step` effects once the testing harness is wired.
+- Unit: RNG repeatability with fixed seed; gridworld `step` rejects wall moves and updates reward/hazard tiles only once; map generator ensures ≥50% reachable free space.
+- Integration: Seeded episode replay over N steps produces identical transition log and cumulative reward across runs.
+- Manual: Seed=1234, size=15x10 play 200 steps twice verifying identical telemetry; confirm play/pause toggles, single-step advances exactly one action, speed slider changes tick interval, reset reinitializes RNG/map, rewards disappear post-collection.
+- Manual visual: Verify canvas draws agent, walls, rewards, hazards distinctly and maintains 60 FPS during continuous play on target hardware.
+- Manual: run npm run dev and confirm the scaffolded interface (canvas, controls, telemetry placeholders) renders correctly.
+- Manual: interact with the control form once logic is implemented to ensure createControls emits the expected events.
+- Implement the planned unit tests (RNG determinism, wall collisions, reward/hazard consumption, map reachability) and run `npm test` with recorded results.
+- Add an integration harness to confirm seeded runs reproduce identical transition logs for N steps and capture the telemetry snapshot.
+- Execute the manual checklist (seed replay, play/pause/step behavior, speed slider, reset, reward removal, telemetry accuracy) and log outcomes in AGENTS.md before re-requesting release.
+- Unit: RNG repeatability with fixed seed; gridworld `step` rejects wall moves and updates reward/hazard tiles only once; map generator ensures ≥50% reachable free space.
+- Integration: Seeded episode replay over N steps produces identical transition log and cumulative reward across runs.
+- Manual: Seed=1234, size=15x10 play 200 steps twice verifying identical telemetry; confirm play/pause toggles, single-step advances exactly one action, speed slider changes tick interval, reset reinitializes RNG/map, rewards disappear post-collection.
+- Manual visual: Verify canvas draws agent, walls, rewards, hazards distinctly and maintains 60 FPS during continuous play on target hardware.
+- Manual: run npm run dev and confirm the scaffolded interface (canvas, controls, telemetry placeholders) renders correctly.
+- Manual: interact with the control form once logic is implemented to ensure createControls emits the expected events.
+- Implement the planned unit tests (RNG determinism, wall collisions, reward/hazard consumption, map reachability) and run `npm test` with recorded results.
+- Add an integration harness to confirm seeded runs reproduce identical transition logs for N steps and capture the telemetry snapshot.
+- Execute the manual checklist (seed replay, play/pause/step behavior, speed slider, reset, reward removal, telemetry accuracy) and log outcomes in AGENTS.md before re-requesting release.
+- Add Jest coverage for RNG repeatability and `gridworld.step` effects once the testing harness is wired.
+- Implement and execute the planned Jest coverage for RNG determinism, gridworld step effects, and map reachability, recording `npm test` output.
+- Run the deterministic replay manual checklist (seed=1234, 200 steps, play/pause/step, speed slider, reset) and log outcomes in AGENTS.md before re-requesting release.
+- Once UI wiring lands, verify the canvas renderer, controls, and telemetry via `npm run dev`, capturing evidence for monitoring and post-release validation.
+- Run npm run build to ensure the bundle succeeds with the new loop.
+- Schedule npm test (when harness lands) to cover play/pause/step invariants and snapshot structure.
+- Manual: launch the UI, use fixed seed to compare play vs step runs, and confirm telemetry reflects speed and done states.
+- Rerun `npm run build` after agent or loop changes to confirm the bundle stays healthy until the Jest harness lands.
+- Run `npm run build` to ensure the bundle continues to compile.
+- Add the planned Jest coverage for RNG/environment when ready and execute `npm test`.
+- Manual smoke: load npm dev server, verify deterministic reset (seed 1234), play/pause/step, speed slider effect, reward/hazard visualization, and telemetry accuracy.
+- Run the browser manually via `npm run dev` to confirm canvas rendering, 60 FPS play mode, play/pause/step/reset controls, speed slider behaviour, and telemetry updates.
+- Execute the planned Jest suites for RNG/gridworld determinism once they’re implemented to lock in regression coverage.
+- Add or restore the deterministic replay harness script, then rerun it with seed 1234 for ≥150 steps to capture PASS evidence.
+- Run `npm run replay -- --seed <seed> --steps <n>` for additional seeds or durations to capture deterministic evidence alongside browser QA.
+- Manual browser smoke via `npm run dev`: verify canvas rendering, play/pause/step cycle, speed slider effects, telemetry updates, and reward/hazard visuals.
+- Implement and execute Jest coverage for RNG determinism, gridworld step effects, and map reachability (`npm test`).
+- Run browser smoke via `npm run dev` to exercise canvas rendering, play/pause/step, speed slider, reward/hazard updates, and telemetry.
+- Implement and execute planned Jest coverage for RNG determinism, gridworld step effects, and map reachability (`npm test`).
+- Re-run the manual browser checklist (seed=1234, 15×10, play/pause/step, speed slider, reset, reward/hazard visuals, telemetry) once the dev server can run in an interactive environment.
+- Keep the recorded build (`npm run build`) and deterministic replay (`npm run replay -- --seed 1234 --steps 180`) as pre-check evidence; add Jest coverage for RNG/gridworld when ready.
+- Manual browser smoke remains pending externally: run `npm run dev -- --host 0.0.0.0 --port 4173`, open http://localhost:4173/, seed 1234 on a 15×10 grid, exercise play→pause→step, sweep the speed slider, confirm reward/hazard consumption plus telemetry updates, then reset and capture PASS/FAIL evidence before shutting the server down. Follow-on automation: add Jest coverage for RNG determinism, gridworld wall/reward logic, and controls, then execute `npm test`.
+- Automated Node coverage now runs via `npm test`, asserting RNG repeatability, gridworld tile-effect consistency, and procedural map reachability.
+- Manual browser smoke checklist (seed 1234, 15×10 grid, play/pause/step, speed slider, reset, reward/hazard visuals, telemetry) still needs to be executed off-sandbox once `npm run dev` can start.
+- Execute `npm run dev -- --host 0.0.0.0 --port 4173` in an unrestricted environment and run the full manual checklist (seed 1234, 15×10 grid, play→pause→step, speed slider min/max, reset, reward/hazard consumption, telemetry accuracy); record PASS/FAIL plus artefacts in AGENTS.md.
+- After manual confirmation, rerun `npm run replay -- --seed 1234 --steps 180` and `npm test` to reconfirm determinism and unit coverage, then proceed with deployment monitoring focused on control responsiveness and reward/hazard state transitions.
+- External browser smoke (run `npm run dev -- --host 0.0.0.0 --port 4173` off-sandbox, open http://localhost:4173/, seed 1234 on a 15×10 grid, exercise play→pause→step, sweep speed slider, confirm reward/hazard visuals and telemetry, then reset); capture PASS/FAIL notes and artefacts, append to AGENTS.md and verification log after completion.
 - Manual browser smoke (external): start `npm run dev -- --host 127.0.0.1 --port 4173` off-sandbox, seed 1234 on the 15x10 grid, exercise play/pause/step, vary speed, reset, and capture canvas plus telemetry proof of reward/hazard handling.
 - Run `npm run dev -- --host 127.0.0.1 --port 4173` outside the sandbox, open http://127.0.0.1:4173, and exercise play/pause, single-step, speed slider, and reset on the 15x10 seed 1234 map while confirming canvas rendering, wall collisions, reward/hazard consumption, and telemetry updates; attach screenshots or logs to verification.md and AGENTS.md.
 - If issues appear, disable the release by reverting this bundle or redeploying the previous artefact, then notify the release channel with findings and mitigation.
 - Manual browser smoke: outside the sandbox run `npm run dev -- --host 127.0.0.1 --port 4173`, open http://127.0.0.1:4173, load the 15×10 grid with seed 1234, verify play→pause→step, sweep the speed slider low→max→mid, trigger reset, and confirm canvas plus telemetry reflect the actions.
 - External browser smoke: `npm run dev -- --host 127.0.0.1 --port 4173`, open http://127.0.0.1:4173, load 15×10 map with seed 1234, verify play→pause→step, speed sweep, reset, canvas rendering, and telemetry; capture evidence.
 - Manual browser smoke (seed 1234, 15×10 map): run `npm run dev -- --host 127.0.0.1 --port 4173` externally, confirm play→pause→step advances one action, sweep the speed slider, trigger reset, verify canvas rendering, and capture telemetry (step, reward, last action, tick rate) with screenshots or video evidence.
+- Manual browser smoke outside sandbox: run `npm run dev -- --host 127.0.0.1 --port 4173`, load the 15×10 map with seed 1234, validate play→pause→step, sweep the speed slider, reset, confirm walls/rewards/hazards behave correctly, and record telemetry values plus screenshots or a short capture.
+- External browser smoke (seed 1234, 15×10 map): run `npm run dev -- --host 127.0.0.1 --port 4173` outside the sandbox, confirm canvas renders, play→pause→step advances exactly one action, speed slider sweep adjusts tick rate, and reset restores the initial state; record telemetry panel values for each action and provide screenshots or a screencast.

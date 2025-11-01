@@ -456,3 +456,38 @@ MODIFIED: AGENTS.md
 Befo...
 - Turn 10: **qa_engineer** [ok] Dev server still can’t remain up inside the sandbox (times out after 15 s), so I couldn’t exercise the browser smoke; external evidence is still required before QA can sign off.
   Instructions: Sandbox still blocks `npm run dev`; run the browser smoke externally. Start `npm run dev -- --host 127.0.0.1 --port 4173`, load the 15×10 grid with seed 1234, then exercise play→pause→step, sweep the speed slider, reset, and verify canvas rendering, wall collisions, reward/haz...
+- Turn 11: **git_commit** [ok] Committed documentation updates capturing the gridworld UI QA blockers and external smoke checklist; verification remains pending external browser evidence even though automated suites (`npm test`, `npm run build`, `npm run replay -- --seed 1234 --steps 180`) already passed. Both `.juniorengineer01/context/decisions.md` and `AGENTS.md` are now recorded on branch `issue-2`.
+  Instructions: Generate a Conventional Commit message summarizing the verified changes. Stage modified files with `git add -A`, create the commit, and record the final commit summary in context_updates.decisions. If there is nothing to commit, state that explicitly without failing. If branch...
+- Turn 12: **conductor** [handoff] Handoff -> qa_engineer | Run the browser smoke outside the sandbox, capture evidence (seed 1234 on 15×10 map: play→pause→step, speed sweep, reset, telemetry check), and update verification/final decision. If everything passes, mark gridworld-ui complete; otherwise log the issues.
+  Handoff: qa_engineer
+  Instructions: Blocking criteria:
+- Final decision indicates work is still blocked.
+- Verification contains failures or pending work.
+- Milestones still open: gridworld-ui (qa_in_progress)
+
+Repository status:
+STAGED: GENTS.md
+
+Before selecting the next agent, inspect the repository status an...
+- Turn 13: **qa_engineer** [blocked] Replay harness still proves deterministic behaviour, but the dev server run times out before we can collect UI evidence. External browser smoke for seed 1234 on the 15×10 map is still required before QA can sign off.
+  Handoff: conductor
+  Instructions: Run the browser smoke outside the sandbox, capture evidence (seed 1234 on 15×10 map: play→pause→step, speed sweep, reset, telemetry check), and update verification/final decision. If everything passes, mark gridworld-ui complete; otherwise log the issues.
+- Turn 14: **conductor** [handoff] {"next_agent":"qa_engineer","instructions":"Log the sandbox timeout attempt, ping a human for the off-sandbox run (`npm run dev -- --host 127.0.0.1 --port 4173`, seed 1234, 15×10 map), and be ready to attach the resulting screenshots/logs so you can mark the verification PASS and close the milestone.","context_updates":{"verification":["FAILED – `npm run dev -- --host 127.0.0.1 --port 4173` (sandbox) timed out after 15 s; external browser smoke still outstanding.","PENDING – External browser smoke (seed 1234, 15×10 map) awaits out-of-sandbox execution; dev server launch is blocked inside current environment."],"milestones":{"gridworld-ui":{"status":"qa_in_progress","notes":"Sandbox dev-server attempt timed out; awaiting external browser smoke evidence (seed 1234 on 15×10 map)."}},"notes":["Thought: Manual browser verification is still missing; capture the failed dev-server attempt and queue the external run request.","Action: none","Observation: Routing qa_engineer to document the sandbox timeout and coordinate the off-sandbox smoke so we can record PASS evidence once it lands."]},"status":"handoff"}
+  Instructions: Replay harness still proves deterministic behaviour, but the dev server run times out before we can collect UI evidence. External browser smoke for seed 1234 on the 15×10 map is still required before QA can sign off.
+
+## Session 2025-11-01T20:56:41.116642Z
+- Turn 1: **conductor** [handoff] Handoff -> qa_engineer | Draft a concise user-facing QA handoff: explain the sandbox can’t run `npm
+  Handoff: qa_engineer
+  Instructions: Blocking criteria:
+- Final decision indicates work is still blocked.
+- Verification contains failures or pending work.
+- Milestones still open: gridworld-ui (qa_in_progress)
+
+Repository status:
+            STAGED: juniorengineer01/context/decisions.md
+MODIFIED: .juniorengineer...
+- Turn 2: **qa_engineer** [blocked] Dev server runs are blocked in this sandbox, so we need an out-of-band browser smoke: launch `npm
+  Handoff: conductor
+  Instructions: Draft a concise user-facing QA handoff: explain the sandbox can’t run `npm run dev`, list the exact external smoke steps (seed 1234, 15×10 map, play→pause→step, speed sweep, reset), and specify the evidence we need (screenshots or screencast plus notes on telemetry). Update ve...
+- Turn 3: **conductor** [handoff] {"next_agent":"qa_engineer","instructions":"We can’t launch the dev server here. Please draft a
+  Instructions: Dev server runs are blocked in this sandbox, so we need an out-of-band browser smoke: launch `npm run dev -- --host 127.0.0.1 --port 4173`, load the 15×10 grid with seed 1234, exercise play→pause→step, sweep the speed slider, then reset; share screenshots or a short recording ...
