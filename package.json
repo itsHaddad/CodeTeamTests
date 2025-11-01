@@ -1,0 +1,23 @@
+{
+  "name": "itshaddad-codeteamtests",
+  "version": "1.0.0",
+  "description": "Testing creating features and fixing bugs",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/devServer.js",
+    "build": "node scripts/build.js",
+    "test": "node --test tests",
+    "replay": "node scripts/replay.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itsHaddad/CodeTeamTests.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/itsHaddad/CodeTeamTests/issues"
+  },
+  "homepage": "https://github.com/itsHaddad/CodeTeamTests#readme"
+}

@@ -1,0 +1,1 @@
+- package.json:8 now exposes `npm run replay`, and scripts/replay.js:1 adds a headless harness that instantiates the shared RNG, map factory, gridworld, and game loop twice per seed to assert deterministic snapshots while suppressing timestamp noise.
